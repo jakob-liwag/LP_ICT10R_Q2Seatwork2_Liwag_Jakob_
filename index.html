@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title><link rel="stylesheet" 
+href="https://pyscript.net/latest/pyscript.css" /><link 
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script defer src="https://pyscript.net/latest/pyscript.js"></script>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+        background-color: #f4fff5;
+        margin: 0;
+        padding: 0;
+}
+
+.container {
+     max-width: 400px;
+        margin: 30px auto;
+        background-color: #ffffff;
+        border: 2px solid #c6c7f2;
+        border-radius: 16px;
+        box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        padding: 20px;
+}
+h2 {
+    text-align: center;
+    color: #00f500;
+    margin-bottom: 20px;
+}
+
+
+.btn {
+        background-color: lightgray;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .btn:hover {
+        background-color: #00c358;
+
+    
+    }.subject-label {
+    background-color: #00f5a1; /* bright aqua-green */
+    color: black;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-right: 8px;
+    min-width: 70px;
+    text-align: center;
+    display: inline-block;
+}
+    .result-box {
+        background-color: #fff0f0;
+        padding: 10px;
+        margin-top: 15px;
+        border-radius: 8px;
+    }
+    .final-result {
+        background-color: #fff0cc;
+        text-align: center;
+        padding: 10px;
+        border-radius: 8px;
+        font-weight: bold;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+    <div class="grades container">
+
+     <h1 style="color: rgb(112, 197, 227);">Student Grade Calculator</h1>
+
+    <h2>Enter Your Grades</h2>
+
+    <div class="row mb-3">
+  <div class="col-md-6 d-flex mb-2">
+    <label for="Fname">First Name</label>
+    <input type="text" id="Fname" class="form-control" placeholder="">
+  </div>
+  
+   <div class="col-md-6 d-flex mb-2">
+    <label for="Lname">Last Name</label>
+    <input type="text" id="Lname" class="form-control" placeholder="">
+  </div>
+</div>
+
+
+     <div class="row mb-3">
+      <div class="col-md-6 d-flex mb-2">
+        <label class="subject-label" for="science">Science</label>
+        <input type="text" id="science" class="form-control" placeholder="84">
+      </div>
+      <div class="col-md-6 d-flex mb-2">
+        <label class="subject-label" for="Math">Math</label>
+        <input type="text" id="Math" class="form-control" placeholder="84">
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-6 d-flex mb-2">
+        <label class="subject-label" for="English">English</label>
+        <input type="text" id="English" class="form-control" placeholder="84">
+      </div>
+      <div class="col-md-6 d-flex mb-2">
+        <label class="subject-label" for="Filipino">Filipino</label>
+        <input type="text" id="Filipino" class="form-control" placeholder="84">
+      </div>
+    </div>
+
+    <div class="row mb-3">
+      <div class="col-md-6 d-flex mb-2">
+        <label class="subject-label" for="ICT">ICT</label>
+        <input type="text" id="ICT" class="form-control" placeholder="84">
+      </div>
+      <div class="col-md-6 d-flex mb-2">
+        <label class="subject-label" for="PE">PE</label>
+        <input type="text" id="PE" class="form-control" placeholder="84">
+      </div>
+    </div>
+
+    <button type="button" class="btn-success" py-click="Compute">Compute Average</button>
+  </div>
+
+
+    <div class="result container" style="text-align: left; border: 2px solid rgb(173, 230, 192); border-radius: 10px; padding: 10px; margin-top: 20px; background-color: rgb(134, 199, 255);">
+    <h4 id="name">Your Name will appear here.</h4>
+    <p id="grades">Your Subject Grades will Appear here.</p>
+    <h4 id="average">Your total average will appear here.</h4>
+  </div> 
+</div>
+
+
+       <py-script src="main.py"></py-script>
+</body>
+</html>
